@@ -29,7 +29,7 @@ We take security seriously. Ourselves, considerably less so.
 | **Pizza Museum** | Preserving digital artwork and its stories. |
 | **Pizza Bank** | The founder's existing collection and potential future Museum acquisitions. |
 
-[Gobs Kennel Club](./GKC-Whitepaper.md) is our first rescue project. The Pups have their own mission, treasury and business model.
+[Gobs Kennel Club](https://github.com/TrustCrust/gobs-kennel-club) is our first rescue project. The Pups have their own mission, treasury and business model.
 
 ## The Founding Table
 
