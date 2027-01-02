@@ -1,45 +1,58 @@
-# Trust Crust
+# Trust Crust 🍕
 
-**Founding whitepaper · v0.7 · 30 December 2026**
+Founding Whitepaper · v0.8 · 2 January 2027
 
-*Everyone deserves a slice.*
+Everyone deserves a slice.
 
-## TL;DR 🍕
+## TL;DR
 
-- A collector-led community built around art, preservation and pizza culture.
-- Up to 999 individually crafted artworks on Ethereum, beginning with ten personally invited paying members.
-- A long-term ambition to build a sustainable collective, acquire a community-owned art collection and gradually share control with its members.
+- An upcoming NFT collection on Ethereum.
+- Up to 999 unique, individually crafted artworks.
+- Beginning with ten personally invited founding members.
+- Built around art, digital culture, community and pizza.
+- A long-term ambition to preserve digital culture and build
+  a sustainable, community-led collective.
 
-## The bigger pie
+## The Bigger Pie
 
-Web3 is full of incredible art, people and ideas. Too often, communities lose their homes when the people behind their projects disappear.
+Web3 is full of incredible art, people and ideas.
 
-Trust Crust exists to bring collectors together, preserve digital culture and build something that can survive its founder.
+Too often, communities lose their homes when the people
+behind their projects disappear.
 
-Inspired by Bitcoin's decentralised philosophy, we want responsibility and decision-making to gradually move into the hands of the community.
+Trust Crust exists to bring collectors together, preserve
+digital culture and build something that can survive
+its founder.
+
+Inspired by Bitcoin's decentralised philosophy, our
+ambition is to gradually share responsibility and
+decision-making with the community.
 
 We take security seriously. Ourselves, considerably less so.
 
-## What's in the box?
-
-| Project | Purpose |
-| --- | --- |
-| **Trust Crust** | The collective and proposed flagship art collection. |
-| **Crusty Foundation** | A proposed programme for preserving and reviving projects. |
-| **Pizza Museum** | Preserving digital artwork and its stories. |
-| **Pizza Bank** | The founder's existing collection and potential future Museum acquisitions. |
-
-[Gobs Kennel Club](https://github.com/TrustCrust/gobs-kennel-club) is our first rescue project. The Pups have their own mission, treasury and business model.
-
 ## The Founding Table
 
-We propose releasing **up to 999 individually crafted artworks on Ethereum**, each a unique piece of the Trust Crust universe.
+Every good gathering begins around a table.
 
-Drawing on PizzaZak's own photography and the creative ambition of digital artists like Beeple, we'll explore the playful intersection of photography, surreal digital art, storytelling and, of course, pizza.
+Trust Crust proposes releasing up to 999 unique artworks
+on Ethereum, beginning with ten personally invited
+founding members.
 
-Every artwork will be individually composed, art-directed and finished by hand, using digital tools, including AI where it serves the creative vision. No mass-generated trait combinations. Each piece will have its own personality and story, just like the collector who takes it home.
+Drawing on PizzaZak's photography and creative direction,
+the collection explores the intersection of photography,
+surreal digital art, storytelling and pizza culture.
 
-| Phase | Total artworks planned |
+Each artwork will be individually composed, art-directed
+and finished using digital tools, including AI where it
+serves the creative vision.
+
+No mass-generated trait combinations.
+
+Every piece has its own personality and story.
+
+## Growing Organically
+
+| Phase | Total Planned Supply |
 | --- | ---: |
 | The Founding Table | 10 |
 | Pizza Party | 99 |
@@ -47,47 +60,117 @@ Every artwork will be individually composed, art-directed and finished by hand, 
 | The Collective | 599 |
 | The Final Slice | 999 |
 
-The first ten members will be personally invited and offered unique paid artworks. Later rounds could welcome applications and community nominations. This helps reduce bot participation and gives us room to grow naturally.
+Each phase represents potential growth rather than
+a guaranteed release schedule.
 
-We want the first membership to cost around **the price of a pizza**. Exact prices and terms will be agreed before release. There is no deadline to reach 999.
+The first ten members will be personally invited and
+offered unique paid artworks. Future phases may welcome
+applications and community nominations.
 
-## A slice of the community
+Our ambition is to make initial participation accessible,
+around the price of a pizza. Exact pricing and terms
+will be confirmed before release.
 
-We want members to have a place at the table, a voice in our direction, opportunities to collaborate and access to experiences as they develop. Guest passes and partner benefits are ideas to explore.
+No rush. No countdown.
 
-We would also like to explore future economic participation, including a concept called **Pizza Sats**, potentially backed by Bitcoin. These ideas would require sustainable funding, community approval and professional review.
+## Good Things Deserve a Second Chance
 
-There is no promise of future tokens, treasury ownership, guaranteed returns or payments.
+Trust Crust believes great art and communities deserve
+to outlive their creators.
+
+[Gobs Kennel Club](https://trustcrust.xyz/gkc) is our
+first rescue project, focused on Web3 security,
+education and community preservation.
+
+GKC operates with its own mission, treasury and
+business model.
 
 ## The Pizza Museum
 
-The Museum celebrates the art, memories and history behind digital collectibles.
+Every piece of art has a story worth preserving.
 
-Today, the existing Pizza Museum and Pizza Bank assets belong to the founder. As Trust Crust grows, its treasury may buy selected artworks from the founder or other collectors, building a collection owned by the collective.
+The Pizza Museum celebrates the artists, collectors,
+communities and curious moments that have shaped Web3.
 
-Any purchase from the founder must have a transparent price, independent approval and sufficient funds remaining for operations. Private assets only become community assets once a transfer is documented. There is no guaranteed buyout.
+The existing collection is privately owned by PizzaZak.
 
-## Keeping the ovens running
+Our long-term ambition is to gradually build a
+community-owned collection through transparent,
+documented acquisitions.
 
-Trust Crust aims to sustain itself through art releases, creative commissions, partnerships, events and its own membership activities. All project funds will be accounted for separately from personal holdings and from GKC.
+Any acquisition from the founder must have transparent
+pricing, independent approval and sufficient funding
+remaining for operations.
 
-Early work may be voluntary. As income grows, approved compensation can support the people doing the work. Available surplus can be reinvested into art, preservation and community initiatives.
+There is no guaranteed acquisition or founder buyout.
 
-The goal is to keep building long after the last NFT is minted.
+## A Seat at the Table
 
-## Beyond the screen
+We want members to have a place in the community,
+a voice in its direction and opportunities to collaborate.
 
-PizzaZak brings photography, storytelling and pizza culture to the community. We'd love to explore local pizza nights, collaborations, original prints and perhaps one day a real pizzeria, if demand and resources allow.
+Future experiences, partnerships, membership benefits
+and economic participation may be explored as the
+collective develops.
 
-## What's next?
+Ideas such as Pizza Sats remain exploratory and would
+require sustainable funding, community approval and
+professional review.
+
+There is no promise of future tokens, treasury ownership,
+guaranteed returns or payments.
+
+## Keeping the Ovens Running
+
+Trust Crust aims to build a sustainable model through:
+
+- Original art releases
+- Creative commissions
+- Community collaborations
+- Partnerships
+- Events and experiences
+
+Project funds will be accounted for separately from
+personal holdings and Gobs Kennel Club.
+
+As sustainable income develops, approved compensation
+may support contributors, while available surplus may
+be reinvested into art and community initiatives.
+
+The goal is to keep building long after the last
+artwork is released.
+
+## Beyond the Screen
+
+Pizza brings people together.
+
+Over time, we would love to explore physical artworks,
+pizza nights, exhibitions and real-world collaborations.
+
+Perhaps even a real pizzeria one day.
+
+## What's Next?
 
 1. Share the vision and gather honest feedback.
-2. Develop the first art concepts and meet prospective founding members.
-3. Launch the Founding Table when we can deliver on its terms.
-4. Build recurring income and gradually share control with the community.
+2. Develop the founding artworks.
+3. Identify the ten founding members.
+4. Launch the Founding Table when ready.
+5. Build sustainably and gradually share responsibility.
 
-Trust Crust is in development. There is no open mint, active financial offering or confirmed launch date. Future releases and benefits will depend on available funding, clear terms and community input.
+## Current Status
 
-Bring your ideas, your stories and your appetite.
+Trust Crust is in development.
 
-**Pass the pizza.**
+There is no active mint, financial offering or confirmed
+launch date.
+
+Future releases and benefits depend on available
+resources, community input and clearly defined terms.
+
+[trustcrust.xyz](https://trustcrust.xyz)
+
+---
+
+Good dough takes time.
+
+In Crust We Trust.
