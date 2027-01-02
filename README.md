@@ -1,35 +1,31 @@
 # Trust Crust 🍕
 
-*Everyone deserves a slice.*
+Everyone deserves a slice.
 
-An independent collective built around art, digital
-culture, community and a questionable obsession with pizza.
-
-## What's in the box?
-
-- 🍕 Trust Crust — 999 individually crafted artworks.
-- 🖼️ Pizza Museum — Preserving digital art and culture.
-- 🏦 Pizza Bank — Supporting our long-term vision.
-- 🤝 Crusty Foundation — Giving projects a second chance.
+An upcoming NFT collection on Ethereum, exploring art, digital culture, community and a questionable obsession with pizza.
 
 ## The Founding Table
 
-Good things take time.
+Up to 999 unique, individually crafted artworks, combining original photography, digital art and storytelling.
 
-We're starting with ten personally invited founding
-members and growing organically from there.
+It all begins with ten founding members, growing organically from there.
 
-## Part of the family
+## Beyond the Crust
 
-🐶 [Gobs Kennel Club](https://github.com/TrustCrust/gobs-kennel-club)
-— Our first rescue project.
+- **Gobs Kennel Club** — Giving forgotten projects a second chance and making Web3 safer.
+- **Pizza Museum** — Preserving digital art, culture and the stories behind them.
 
-## Follow the dough
+## Follow the Dough
 
-📖 [Read our founding whitepaper](./WHITEPAPER.md)
+- [Official website](https://trustcrust.xyz)
+- [Founding whitepaper](WHITEPAPER.md)
+- [Development history](CHANGELOG.md)
+- [Gobs Kennel Club](https://github.com/TrustCrust/gobs-kennel-club)
 
-Currently in development. No active mint.
+Currently in development. No active mint or confirmed launch date.
 
 ---
 
-**In Crust We Trust.**
+Good dough takes time.
+
+In Crust We Trust.
